@@ -48,7 +48,7 @@ Crud-gerencial/
 +-- logout.php
 +-- validar.php
 
-## Instalação
+## URL
 
 1.Acesse `http://localhost/Crud-gerencial/login.php`.
 
