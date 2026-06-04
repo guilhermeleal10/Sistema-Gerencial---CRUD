@@ -86,7 +86,7 @@ CREATE TABLE tarefas (
 );
 ```
 
-## Como acesso do sistema
+## Acesso do sistema
 
 Usuário inicial:
 
